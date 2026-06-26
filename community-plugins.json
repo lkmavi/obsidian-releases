@@ -35831,5 +35831,12 @@
     "author": "Andre Hessler",
     "description": "A blue, dual-panel orthodox file manager for your vault — inspired by classic DOS file commanders. Browse, copy, move, rename and preview notes and attachments in two panels. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "typ127/vault-commander"
+  },
+  {
+    "id": "lkmavi-vault-sync",
+    "name": "Vault Sync",
+    "author": "lkmavi",
+    "description": "Auto git sync — commit & push on every save, periodic pull with fetch-before-pull, and local webhook trigger for CI/CD.",
+    "repo": "lkmavi/vault-sync-obsidian"
   }
 ]
